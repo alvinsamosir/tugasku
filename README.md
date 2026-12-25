@@ -4,7 +4,7 @@ Pencatat tugas kuliah (React + Vite). Data disimpan di browser.
     npm install
     npm run dev
 
-## Docker (ganti USERNAME)
+## Docker
     docker build -t alvinsamosir/tugasku:v1-UTS .
     docker run -p 8080:80 USERNAME/tugasku:v1-UTS
     docker login
