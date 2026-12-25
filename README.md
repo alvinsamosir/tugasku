@@ -1,13 +1,11 @@
 # TugasKu
 Pencatat tugas kuliah (React + Vite). Data disimpan di browser.
-Link Docker alvinsamosir/tugasku:v1-UTS
-
 ## Menjalankan
     npm install
     npm run dev
 
 ## Docker (ganti USERNAME)
-    docker build -t USERNAME/tugasku:v1-UTS .
+    docker build -t alvinsamosir/tugasku:v1-UTS .
     docker run -p 8080:80 USERNAME/tugasku:v1-UTS
     docker login
     docker push USERNAME/tugasku:v1-UTS
