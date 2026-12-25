@@ -10,7 +10,7 @@ Pencatat tugas kuliah (React + Vite). Data disimpan di browser.
     docker login
     docker push USERNAME/tugasku:v1-UTS
 
-Docker Hub: https://hub.docker.com/r/USERNAME/tugasku
+Docker Hub: https://hub.docker.com/r/alvinsamosir/tugasku
 
 ## Design pattern
 - Container-Presenter: `TaskContainer` mengatur data; `TaskForm` dan `TaskList` menampilkan.
