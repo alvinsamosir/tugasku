@@ -13,7 +13,14 @@
 Tujuan, story yang diambil, estimasi:
 
 ## Sprint Review
-Yang selesai, yang belum, masukan:
+Dashboard
+<img width="960" height="600" alt="Screenshot 2026-12-25 230433" src="https://github.com/user-attachments/assets/59f454be-5607-4f13-a6c8-ffa29412b1cd" />
+
+Docker Run
+<img width="960" height="600" alt="Screenshot 2026-12-25 230510" src="https://github.com/user-attachments/assets/1301386f-e0ac-4e67-abfa-911851e518da" />
+
+
+
 
 ## Retrospektif
 Berjalan baik, kendala, perbaikan:
