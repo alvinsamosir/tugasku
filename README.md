@@ -1,5 +1,6 @@
 # TugasKu
 Pencatat tugas kuliah (React + Vite). Data disimpan di browser.
+Link Docker alvinsamosir/tugasku:v1-UTS
 
 ## Menjalankan
     npm install
