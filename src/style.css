@@ -11,3 +11,15 @@ li{display:flex;gap:.75rem;align-items:center;padding:.75rem 0;border-bottom:1px
 li div{flex:1;display:flex;flex-direction:column}
 .done strong{text-decoration:line-through;opacity:.6}
 .late small{color:#d33}
+
+select{font:inherit;padding:.5rem}
+header{display:flex;gap:.75rem;align-items:center}
+header h1{flex:1}
+.auth{max-width:22rem}
+.auth form{flex-direction:column}
+.auth form input{flex:none}
+li form{flex:1;margin:0}
+nav input{flex:1 1 9rem}
+aside{border-left:4px solid #c80;padding:.5rem .75rem;background:#c801}
+.soon small{color:#c80}
+.error{color:#d33}

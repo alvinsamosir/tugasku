@@ -9,6 +9,20 @@
 | US5 | menghapus tugas agar daftar rapi | Hapus | Rendah | 2 |
 | US6 | melihat jumlah tugas terlambat agar segera bertindak | Ringkasan | Sedang | 2 |
 
+## Backlog lanjutan (UAS)
+
+| ID | User story (Sebagai mahasiswa/tim, saya ingin...) | Feature | Prioritas | Sprint |
+|----|----|----|----|----|
+| US7 | punya akun agar tugas saya privat | Login | Tinggi | 3 |
+| US8 | membuka tugas dari perangkat lain | API + database, sinkron | Tinggi | 3 |
+| US9 | mengubah tugas yang salah ketik | Edit | Sedang | 3 |
+| US10 | diingatkan sebelum tenggat | Pengingat H-3 | Sedang | 3 |
+| US11 | mencari dan memberi prioritas tugas | Pencarian, prioritas | Rendah | 3 |
+| US12 | kode diperiksa otomatis | CI GitHub Actions | Tinggi | 4 |
+| US13 | melacak error di server | Custom logger | Tinggi | 4 |
+| US14 | memakai aplikasi secara online | Deploy Railway | Tinggi | 4 |
+| US15 | mencoba tanpa mendaftar | Akun demo | Sedang | 4 |
+
 ## Sprint Planning (isi sesuai kenyataan)
 Tujuan, story yang diambil, estimasi:
 

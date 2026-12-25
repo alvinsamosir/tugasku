@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+
+  docker:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t tugasku .
+      - name: Cek container hidup
+        run: |
+          docker run -d --name app -p 3000:3000 tugasku
+          curl --fail --retry 10 --retry-delay 2 --retry-all-errors http://localhost:3000/api/health
+          curl --fail http://localhost:3000/ | grep TugasKu
+      - if: failure()
+        run: docker logs app
